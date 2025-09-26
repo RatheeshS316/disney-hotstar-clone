@@ -1,0 +1,30 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to bottom, #292e3a 0%, #0D111C 100%);
+    color:whitesmoke; 
+    font-family:Avenir-Roman , sans-serif; 
+    overflow-x:visible;
+    min-height: 100vh;
+}
+
+/* Debug styles to ensure content is visible */
+#root {
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+/* Ensure all text is visible */
+h1, h2, h3, h4, h5, h6, p, span, div {
+    color: inherit;
+}
+
