@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import styled from "styled-components";
 import axios from "axios";
 import { Link, useParams } from "react-router-dom";
+import Playbutton1 from "/images/play-icon-black.png";
+import Playbutton2 from "/images/play-icon-white.png";
 
 const Detail = () => {
   const { id } = useParams();
@@ -78,7 +80,7 @@ const Detail = () => {
         {/* 🎮 Controls */}
         <Control>
           <PlayButton>
-            <img src="/images/play-icon-black.png" alt="Play" />
+            <img src={Playbutton1} alt="Play" />
             <span>PLAY</span>
           </PlayButton>
 
@@ -88,7 +90,7 @@ const Detail = () => {
                 window.open(`https://www.youtube.com/watch?v=${video}`, "_blank")
               }
             >
-              <img src="/images/play-icon-white.png" alt="Trailer" />
+              <img src={Playbutton2} alt="Trailer" />
               <span>TRAILER</span>
             </TrailerButton>
           )}
