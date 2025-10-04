@@ -1,7 +1,8 @@
 import React from "react";
 import styled from "styled-components";
 import {Link} from "react-router-dom"
-
+import Playstore from "/images/google-playstorelogo.webp";
+import Appstore from "/images/ios-appstorelogo.webp"
 function Footerpage() {
   return (
     <Container>
@@ -46,8 +47,8 @@ function Footerpage() {
             <i className="fab fa-twitter"></i>
           </p>
           <div className="app-links">
-            <img src="/images/google-playstorelogo.webp" alt="Google Play" />
-            <img src="/images/ios-appstorelogo.webp" alt="App Store" />
+            <img src={Playstore} alt="Google Play" />
+            <img src={Appstore} alt="App Store" />
           </div>
           <Link to={"/"}>
           <Button>Logout</Button>

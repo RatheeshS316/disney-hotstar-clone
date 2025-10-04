@@ -1,36 +1,47 @@
 import styled from "styled-components";
+import Disney from "/images/viewers-disney.png";
+import Disneyvideo from "/videos/disney.mp4";
+import Pixar from "/images/viewers-pixar.png";
+import Pixarvideo from "/videos/pixar.mp4";
+import Marvel from "/images/viewers-marvel.png";
+import Marvelvideo from "/videos/marvel.mp4";
+import Starwars from "/images/viewers-starwars.png";
+import Starwarsvideo from "/videos/star-wars.mp4";
+import National from "/images/viewers-national.png";
+import Nationalvideo from "/videos/national.mp4";
+
 
 const Viewers = () => {
   return (
     <Container>
       <Wrap>
-        <img src="/images/viewers-disney.png" alt="Disney" />
+        <img src={Disney} alt="Disney" />
         <video autoPlay loop playsInline muted>
-          <source src="/videos/disney.mp4" type="video/mp4" />
+          <source src={Disneyvideo} type="video/mp4" />
         </video>
       </Wrap>
       <Wrap>
-        <img src="/images/viewers-pixar.png" alt="Pixar" />
+        <img src={Pixar} alt="Pixar" />
         <video autoPlay loop playsInline muted>
-          <source src="/videos/pixar.mp4" type="video/mp4" />
+          <source src={Pixarvideo} type="video/mp4" />
         </video>
       </Wrap>
       <Wrap>
-        <img src="/images/viewers-marvel.png" alt="Marvel" />
+        <img src={Marvel} alt="Marvel" />
         <video autoPlay loop playsInline muted>
-          <source src="/videos/marvel.mp4" type="video/mp4" />
+          <source src={Marvelvideo} type="video/mp4" />
         </video>
       </Wrap>
       <Wrap>
-        <img src="/images/viewers-starwars.png" alt="Star Wars" />
+        <img src={Starwars} alt="Star Wars" />
         <video autoPlay loop playsInline muted>
-          <source src="/videos/star-wars.mp4" type="video/mp4" />
+          <source src={Starwarsvideo} type="video/mp4" />
         </video>
       </Wrap>
       <Wrap>
-        <img src="/images/viewers-national.png" alt="National Geographic" />
+        <img src={National} alt="National Geographic" />
         <video autoPlay loop playsInline muted>
-          <source src="/videos/national.mp4" type="video/mp4" />
+          <source src={Nationalvideo} type="video/mp4" />
         </video>
       </Wrap>
     </Container>

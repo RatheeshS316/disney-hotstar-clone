@@ -5,6 +5,10 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styled from "styled-components";
+import Imgslider1 from "/images/slider-badag.jpg";
+import Imgslider2 from "/images/slider-badging.jpg";
+import Imgslider3 from "/images/slider-scale.jpg";
+import Imgslider4 from "/images/slider-scales.jpg";
 
 const ImgSlider = () => {
   let settings = {
@@ -20,16 +24,16 @@ const ImgSlider = () => {
   return (
     <Carousel {...settings}>
       <Wrap>
-        <img src="/images/slider-badag.jpg" alt="Slider 1" />
+        <img src={Imgslider1} alt="Slider 1" />
       </Wrap>
       <Wrap>
-        <img src="/images/slider-badging.jpg" alt="Slider 2" />
+        <img src={Imgslider2} alt="Slider 2" />
       </Wrap>
       <Wrap>
-        <img src="/images/slider-scale.jpg" alt="Slider 3" />
+        <img src={Imgslider3} alt="Slider 3" />
       </Wrap>
       <Wrap>
-        <img src="/images/slider-scales.jpg" alt="Slider 4" />
+        <img src={Imgslider4} alt="Slider 4" />
       </Wrap>
     </Carousel>
   );

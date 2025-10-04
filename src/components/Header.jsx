@@ -3,6 +3,15 @@ import styled from "styled-components";
 import { useSelector, useDispatch } from "react-redux";
 import { selectUserName, selectUserPhoto } from "./userSlice";
 import { handleAuth } from "./auth";
+import Headerlogo from '/images/logo.svg';
+import Homeicon from '/images/home-icon.svg';
+import Searchicon from '/images/search-icon.svg';
+import Watchlisticon from '/images/watchlist-icon.svg';
+import Originalicon from '/images/original-icon.svg';
+import Movieicon from '/images/movie-icon.svg';
+import Seriesicon from '/images/series-icon.svg';
+import Kidsimage from '/images/kid.svg';
+import profileimg from '/images/logo.svg';
 
 const Header = () => {
   const dispatch = useDispatch();
@@ -12,7 +21,7 @@ const Header = () => {
   return (
     <Nav>
       {/* Logo */}
-      <Logo src="/images/logo.svg" alt="Hotstar Logo" />
+      <Logo src={Headerlogo} alt="Hotstar Logo" />
 
       {/* If NOT logged in → show login button */}
       {!userName ? (
@@ -24,31 +33,31 @@ const Header = () => {
           {/* Menu */}
           <Navmenu>
             <a>
-              <img src="/images/home-icon.svg" alt="Home" />
+              <img src={Homeicon} alt="Home" />
               <span>HOME</span>
             </a>
             <a>
-              <img src="/images/search-icon.svg" alt="Search" />
+              <img src={Searchicon} alt="Search" />
               <span>SEARCH</span>
             </a>
             <a>
-              <img src="/images/watchlist-icon.svg" alt="Watchlist" />
+              <img src={Watchlisticon} alt="Watchlist" />
               <span>WATCHLIST</span>
             </a>
             <a>
-              <img src="/images/original-icon.svg" alt="Originals" />
+              <img src={Originalicon} alt="Originals" />
               <span>ORIGINALS</span>
             </a>
             <a>
-              <img src="/images/movie-icon.svg" alt="Movies" />
+              <img src={Movieicon} alt="Movies" />
               <span>MOVIES</span>
             </a>
             <a>
-              <img src="/images/series-icon.svg" alt="Series" />
+              <img src={Seriesicon} alt="Series" />
               <span>SERIES</span>
             </a>
             <a className="image">
-              <img src="/images/kid.svg" alt="Kids" />
+              <img src={Kidsimage} alt="Kids" />
             </a>
           </Navmenu>
 
@@ -56,7 +65,7 @@ const Header = () => {
           <UserProfile>
           <UserImg
             onClick={() => handleAuth(userName, dispatch)}
-            src={userPhoto || "/images/logo.jpg"}
+            src={userPhoto || "${profileimg}"}
             alt={userName || "User"}
           />
           <span>{userName}</span>

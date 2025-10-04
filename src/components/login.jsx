@@ -4,6 +4,10 @@ import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { selectUserName } from './userSlice';
 import { handleAuth } from './auth';
+import Ctalogo1 from '/images/cta-logo-one.svg';
+import Ctalogo2 from '/images/cta-logo-two.png';
+import loginbg from '/images/login-background.jpg';
+
 
 const Login = () => {
   const dispatch = useDispatch();
@@ -19,12 +23,12 @@ const Login = () => {
   return (
     <Container>
       <CTA>
-        <CTALogo1 src="/images/cta-logo-one.svg" />
+        <CTALogo1 src={Ctalogo1} alt="CTA Logo 1" />
         <SignUp onClick={() => handleAuth(userName, dispatch)}>GET ALL THERE</SignUp>
         <Description>
           Get Premium Access to Raya and the last Dragon for an Additional fee with a Disney+ Subscription. As of 26/08/25, the price and the Disney+ and the Disney Bundle Will Increased by $1.
         </Description>
-        <CTALogo2 src="/images/cta-logo-two.png" />
+        <CTALogo2 src={Ctalogo2} />
       </CTA>
     </Container>
   );
@@ -47,7 +51,7 @@ const Container = styled.div`
     left: 0;
     right: 0;
     background-position: top;
-    background-image: url("/images/login-background.jpg");
+    background-image: url(${loginbg});
     background-size: cover;
     background-repeat: no-repeat;
     z-index: -1;
